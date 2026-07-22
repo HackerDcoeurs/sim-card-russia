@@ -1,0 +1,47 @@
+:root {
+  --bg0:#ffeec19c;
+  --bg1:#a0eaff8d;           
+  --bg2:#ecdcb4;
+  --spe: rgba(21, 5, 255, 0.885);
+  --ink:hsla(9, 31%, 12%, 0.915);  
+}
+
+body {
+    margin: 0 auto;
+    width: 80%;
+    background-color: var(--bg0);
+}
+p {
+    font-family: 'Times New Roman', Times, serif;
+    color: var(--ink);
+    text-shadow: 0.2px 0.2px 0.3px var(--ink);
+}
+
+.main {
+    margin-bottom: 15px;
+    background: var(--bg1);
+    box-sizing: border-box;
+    padding: 12px 15px;
+    border: 1px solid var(--bg2);
+    border-radius: 4px;
+    box-shadow: 1.2px 1.2px 1.2px  var(--ink);
+}
+
+ul {
+    list-style-type: none;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.section {
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+i {
+    color: var(--spe);
+    text-shadow: var(--ink);
+}
+em {
+   text-decoration: underline;
+   text-shadow: var(--ink); 
+}
